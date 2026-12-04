@@ -1,0 +1,180 @@
+{
+  "version": "FW19_demo",
+  "provenance": {
+    "live_full/partial/gated/history": "Archived firmware C encoder fixtures. Their record identity is 003.",
+    "vitals": "Captured v7 nRF Connect frame from the protocol family.",
+    "power": "Archived firmware C encoder fixture.",
+    "status/battery/summary/event": "Synthetic values following FW19_demo layouts."
+  },
+  "vectors": [
+    {
+      "name": "status_907",
+      "characteristic": "Status",
+      "length": 32,
+      "hex": "07 01 CE 0B 09 00 00 00 32 00 F7 00 A8 00 28 00 00 F7 8B 03 D0 07 01 05 00 00 00 00 00 00 01 01",
+      "fields": {
+        "id": 907,
+        "mtu": 247,
+        "cadence": 2000,
+        "sampleHz": 50
+      }
+    },
+    {
+      "name": "battery_charging",
+      "characteristic": "Battery",
+      "length": 16,
+      "hex": "01 00 01 4E 8F 0F 47 0D 45 0D 49 0D 10 81 02 00",
+      "fields": {
+        "usable": true,
+        "result": 0,
+        "percent": 78,
+        "mv": 3983,
+        "raw": 3399,
+        "charge": 1,
+        "age": 2
+      }
+    },
+    {
+      "name": "battery_saturated",
+      "characteristic": "Battery",
+      "length": 16,
+      "hex": "01 03 00 FF 00 00 FF 0F FF 0F FF 0F 10 84 00 00",
+      "fields": {
+        "usable": false,
+        "result": 3,
+        "percent": 255,
+        "raw": 4095,
+        "charge": 0
+      }
+    },
+    {
+      "name": "live_full",
+      "characteristic": "Data",
+      "length": 168,
+      "hex": "A5 07 42 A0 01 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 30 30 33 01 A5 D6 49 02 C8 69 7B F3 04 35 3F C2 D0 10 3E CC D0 90 3D F3 04 35 40 F3 04 B5 40 00 00 00 00 EB 39 95 3D 23 4F 44 3F 7E 45 8A 3F 6F FF AA 3E 51 77 EF 40 75 82 1C 41 02 EF 00 40 5A DB 0F 41 00 00 00 40 E9 F7 08 40 73 35 AC 3E FC 7E 25 3E 6D C0 53 3F BA F4 37 3C 00 00 80 40 35 75 81 40 43 DE 94 3E FB 86 05 37 FF 68 51 3F 5C DB 39 3E 94 0E A2 3D 04 00 60 3F 00 00 00 40 F6 A9 69 3F 55 55 85 40 C7 80",
+      "fields": {
+        "type": 66,
+        "recordId": 1
+      },
+      "latestFeature": true,
+      "featureField": [
+        "ax_std__1s",
+        "^0\\.70710"
+      ]
+    },
+    {
+      "name": "live_partial",
+      "characteristic": "Data",
+      "length": 168,
+      "hex": "A5 07 42 A0 01 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 30 30 33 01 A5 D6 49 02 C8 2A 68 F3 04 35 3F C3 D0 10 3E BB D0 90 3D 00 00 00 00 00 00 00 00 00 00 00 00 09 3A 95 3D 3B 4E 44 3F 7E 45 8A 3F 16 05 AB 3E 00 00 00 00 00 00 00 00 00 00 00 00 19 37 10 41 00 00 00 40 29 23 0A 40 D4 F4 AD 3E 02 9A 21 3E AB CE 54 3F EE B4 32 3C 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 DE 15 73 3D 04 00 60 3F 00 00 00 40 00 00 00 00 00 00 00 00 37 31",
+      "fields": {
+        "type": 66
+      },
+      "latestFeature": true,
+      "featureField": [
+        "gx_std__1s",
+        "^无效"
+      ]
+    },
+    {
+      "name": "live_gated",
+      "characteristic": "Data",
+      "length": 168,
+      "hex": "A5 07 42 A0 01 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 30 30 33 01 A5 D6 49 02 C8 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 E6 AF",
+      "fields": {
+        "type": 66
+      },
+      "latestFeature": true
+    },
+    {
+      "name": "history",
+      "characteristic": "Data",
+      "length": 40,
+      "hex": "A5 07 32 20 01 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 30 30 33 01 A5 D6 49 63 18",
+      "fields": {
+        "type": 50
+      }
+    },
+    {
+      "name": "basic_live",
+      "characteristic": "Data",
+      "length": 40,
+      "hex": "A5 07 31 20 01 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 30 30 33 01 A5 D6 49 A0 63",
+      "fields": {
+        "type": 49
+      }
+    },
+    {
+      "name": "vitals",
+      "characteristic": "Data",
+      "length": 40,
+      "hex": "A5 07 33 20 D5 1A 03 02 06 00 00 00 FF FF FF FF 00 00 00 03 C8 55 12 00 2B 8C D4 3B A0 14 E2 3B DA 1B AA 3B FC 03 A2 2D",
+      "fields": {
+        "type": 51,
+        "label": "生命体征与穿戴"
+      }
+    },
+    {
+      "name": "system_summary",
+      "characteristic": "Data",
+      "length": 40,
+      "hex": "A5 07 33 20 02 00 01 00 20 00 20 00 78 00 00 00 B8 0B B0 1D 00 08 01 03 02 00 01 00 00 00 00 00 00 00 3E 03 06 01 15 86",
+      "fields": {
+        "type": 51,
+        "label": "系统诊断摘要"
+      }
+    },
+    {
+      "name": "diagnostic_event",
+      "characteristic": "Data",
+      "length": 40,
+      "hex": "A5 07 33 20 03 00 01 01 02 03 02 00 D0 07 00 00 0A 00 00 00 01 00 20 00 00 00 08 00 00 00 00 00 00 00 B8 0B 02 00 66 FD",
+      "fields": {
+        "type": 51,
+        "label": "系统诊断事件"
+      }
+    },
+    {
+      "name": "power",
+      "characteristic": "Data",
+      "length": 80,
+      "hex": "A5 07 43 48 EF BE 01 05 02 3B 44 33 22 11 88 77 66 55 00 FF FF FF 04 03 02 01 00 FE FF FF E0 92 04 00 EF CD AB 89 40 30 20 10 DD CC BB AA 34 12 09 0C 39 30 29 09 8A 02 39 03 01 04 00 00 26 59 41 31 03 00 00 00 00 01 00 00 44 33 22 11 82 01",
+      "fields": {
+        "type": 67,
+        "seq": 48879
+      },
+      "ackHex": "14 44 33 22 11 88 77 66 55"
+    },
+    {
+      "name": "bad_outer_crc",
+      "characteristic": "Data",
+      "length": 168,
+      "hex": "A5 07 42 A0 01 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 30 30 33 01 A5 D6 49 02 C8 69 7B F3 04 35 3F C2 D0 10 3E CC D0 90 3D F3 04 35 40 F3 04 B5 40 00 00 00 00 EB 39 95 3D 23 4F 44 3F 7E 45 8A 3F 6F FF AA 3E 51 77 EF 40 75 82 1C 41 02 EF 00 40 5A DB 0F 41 00 00 00 40 E9 F7 08 40 73 35 AC 3E FC 7E 25 3E 6D C0 53 3F BA F4 37 3C 00 00 80 40 35 75 81 40 43 DE 94 3E FB 86 05 37 FF 68 51 3F 5C DB 39 3E 94 0E A2 3D 04 00 60 3F 00 00 00 40 F6 A9 69 3F 55 55 85 40 C7 81",
+      "reject": "通知 CRC"
+    },
+    {
+      "name": "bad_inner_crc",
+      "characteristic": "Data",
+      "length": 168,
+      "hex": "A5 07 42 A0 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 30 30 33 01 A5 D6 49 02 C8 69 7B F3 04 35 3F C2 D0 10 3E CC D0 90 3D F3 04 35 40 F3 04 B5 40 00 00 00 00 EB 39 95 3D 23 4F 44 3F 7E 45 8A 3F 6F FF AA 3E 51 77 EF 40 75 82 1C 41 02 EF 00 40 5A DB 0F 41 00 00 00 40 E9 F7 08 40 73 35 AC 3E FC 7E 25 3E 6D C0 53 3F BA F4 37 3C 00 00 80 40 35 75 81 40 43 DE 94 3E FB 86 05 37 FF 68 51 3F 5C DB 39 3E 94 0E A2 3D 04 00 60 3F 00 00 00 40 F6 A9 69 3F 55 55 85 40 94 69",
+      "reject": "基础记录 CRC"
+    },
+    {
+      "name": "truncated_frame",
+      "characteristic": "Data",
+      "length": 39,
+      "hex": "A5 07 32 20 01 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 30 30 33 01 A5 D6 49 63",
+      "reject": "长度"
+    }
+  ],
+  "commands": {
+    "start": "01",
+    "stop": "02",
+    "refresh_status": "03",
+    "history": "04",
+    "diagnostic_snapshot": "07 02",
+    "diagnostic_events": "07 03",
+    "power_snapshot": "15",
+    "power_ack_for_fixture": "14 44 33 22 11 88 77 66 55"
+  }
+}
