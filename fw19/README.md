@@ -1,10 +1,10 @@
 # FW19 实时遥测与 OTA
 
-新增独立入口 `fw17/index.html`，旧首页与现有CityU的42字节v2功能保留。此页适配 Petvewi FW19_demo、协议v7、schema2、31维特征。
+新增独立入口 `fw19/index.html`，旧首页与现有CityU的42字节v2功能保留。此页适配 Petvewi FW19_demo、协议v7、schema2、31维特征。
 
 ## 打开网页
 
-在仓库目录运行 `node fw17/serve.mjs`，使用桌面Chrome/Edge访问 `http://127.0.0.1:4173/fw17/`。也可部署到仓库原有静态托管，在原站地址后追加 `/fw17/`。无需安装依赖或构建。不能通过file://直接使用ES模块及示例加载。Web Bluetooth要求HTTPS或localhost；支持情况以当前浏览器与操作系统为准。浏览器/应用内WebView可能不支持蓝牙。
+在仓库目录运行 `node fw19/serve.mjs`，使用桌面Chrome/Edge访问 `http://127.0.0.1:4173/fw19/`。也可部署到仓库原有静态托管，在原站地址后追加 `/fw19/`。无需安装依赖或构建。不能通过file://直接使用ES模块及示例加载。Web Bluetooth要求HTTPS或localhost；支持情况以当前浏览器与操作系统为准。浏览器/应用内WebView可能不支持蓝牙。
 
 ## 查看遥测
 
@@ -33,10 +33,10 @@
 
 ## 测试
 
-`npm run test:fw17` 或 `node --test fw17/tests/*.test.mjs`。测试包含C生成帧、逐字节CRC破坏、任意通知分片、错误schema、预热有效性、缓存去重、镜像预检、OTA逐包应答、断开/错误ACK/旧分区保护、重连结果核对。可设置`FW17_IMAGE`为本机实际OTA_APP路径，额外校验交付镜像；未设置时该项跳过，其他测试不依赖固件目录。
+`npm run test:fw19` 或 `node --test fw19/tests/*.test.mjs`。测试包含C生成帧、逐字节CRC破坏、任意通知分片、错误schema、预热有效性、缓存去重、镜像预检、OTA逐包应答、断开/错误ACK/旧分区保护、重连结果核对。可设置`FW17_IMAGE`为本机实际OTA_APP路径，额外校验交付镜像；未设置时该项跳过，其他测试不依赖固件目录。
 
-`node fw17/serve.mjs`供本地预览；测试不连接真实设备。数据、CSV及文件处理在浏览器本机进行，网页没有遥测上传接口、第三方CDN或分析脚本。
+`node fw19/serve.mjs`供本地预览；测试不连接真实设备。数据、CSV及文件处理在浏览器本机进行，网页没有遥测上传接口、第三方CDN或分析脚本。
 
 ## 本次源码来源
 
-基于GitHub仓库最新提交`bcf9e1cc95d24250fdec53531e45a60756e54c10`新增独立`fw17/`目录；原始CityU/v2业务代码未改，首页增加导航，README和package.json增加说明与测试入口。
+基于GitHub仓库最新提交`bcf9e1cc95d24250fdec53531e45a60756e54c10`新增独立`fw19/`目录；原始CityU/v2业务代码未改，首页增加导航，README和package.json增加说明与测试入口。

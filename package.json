@@ -2,8 +2,10 @@
   "name": "ble-telemetry-web",
   "private": true,
   "scripts": {
-    "test": "node --test tests/*.test.cjs && npm test --prefix imu && npm run test:fw17",
-    "test:fw17": "node --test fw17/tests/*.test.mjs",
-    "preview:fw17": "node fw17/serve.mjs"
+    "test": "node --test tests/*.test.cjs && npm test --prefix imu && npm run test:fw19",
+    "test:fw19": "node --test fw19/tests/*.test.mjs",
+    "test:fw17": "npm run test:fw19",
+    "preview:fw17": "npm run preview:fw19",
+    "preview:fw19": "node fw19/serve.mjs"
   }
 }
