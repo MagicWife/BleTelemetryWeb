@@ -62,8 +62,8 @@ export class FrameStream{
   while(this.buffer.length){
    const start=this.buffer.indexOf(0xa5);if(start<0){this.reset();break;}if(start>0)this.buffer=this.buffer.slice(start);if(this.buffer.length<4)break;
    const n=this.buffer[3];if(n>244){this.buffer=this.buffer.slice(1);this.onError(new ProtocolError('length','非法payload长度'));continue;}const size=n+8;if(this.buffer.length<size)break;
-   const p=this.buffer.slice(0,size);if(crc16(p.subarray(0,-2))!==(p[size-2]|p[size-1]<<8)){this.buffer=this.buffer.slice(1);this.onError(new ProtocolError('outerCrc','接收流CRC错误，重新同步'));continue;}
-   this.buffer=this.buffer.slice(size);try{this.onFrame(parseFrame(p));}catch(e){this.onError(e);}
+   const p=this.buffer.slice(0,size);if(crc16(p.subarray(0,-2))!==(p[size-2]|p[size-1]<<8)){this.buffer=this.buffer.slice(1);this.onError(Object.assign(new ProtocolError('outerCrc','接收流CRC错误，重新同步'),{rawHex:hex(p)}));continue;}
+   this.buffer=this.buffer.slice(size);try{this.onFrame(parseFrame(p));}catch(e){e.rawHex=hex(p);this.onError(e);}
   }
  }
 }
